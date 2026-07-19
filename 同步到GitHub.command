@@ -21,13 +21,13 @@ fi
 
 if git push -u origin main; then
     echo ""
-    echo "🎉 同步完成！ https://github.com/Roy-cheng-wq/restaurant-game"
+    echo "🎉 同步完成！ https://github.com/teffy1025/restaurant-game"
 else
     echo ""
     echo "⚠️  推送失敗。若是第一次使用，請依畫面提示輸入："
-    echo "   Username: 你的 GitHub 帳號 (Roy-cheng-wq)"
+    echo "   Username: 你的 GitHub 帳號 (teffy1025)"
     echo "   Password: Personal Access Token（不是登入密碼）"
-    echo "   Token 申請： https://github.com/settings/tokens"
+    echo "   Token 申請： https://github.com/settings/tokens/new"
 fi
 
 echo ""
