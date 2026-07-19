@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的餐廳</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { height: 100%; }
+        body {
+            background:
+                radial-gradient(1200px 700px at 50% -10%, #16263f 0%, #0a111f 55%, #060b14 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+        }
+        #game-container {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #game-container canvas {
+            border-radius: 12px;
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(90, 130, 180, 0.18);
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container"></div>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+    <script src="js/UITheme.js"></script>
+    <script src="js/DishData.js"></script>
+    <script src="js/DishMenuPanel.js"></script>
+    <script src="js/StaffData.js"></script>
+    <script src="js/StaffPanel.js"></script>
+    <script src="js/KitchenwareData.js"></script>
+    <script src="js/FurnitureData.js"></script>
+    <script src="js/DecorSkinData.js"></script>
+    <script src="js/DecorPanel.js"></script>
+    <script src="js/WorldMapAsset.js"></script>
+    <script src="js/BootScene.js"></script>
+    <script src="js/WorldMapScene.js"></script>
+    <script src="js/ShopSelectScene.js"></script>
+    <script src="js/CityStreetScene.js"></script>
+    <script src="js/GameScene.js"></script>
+    <script src="js/DayEndScene.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

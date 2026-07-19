@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# 素材原始壓縮檔（已解壓，不需進版控）
+assets/*.zip
+
+# Claude 本機工作設定
+.claude/
